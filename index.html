@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricky Depa Susanto | Biology Graduate — Laboratory Research &amp; Field Operations</title>
+  <meta name="description" content="Official portfolio of Ricky Depa Susanto (B.Sc. in Biology, Universitas Diponegoro). Specializing in Laboratory Analysis, R&D/QC, Scientific Research, and Field Operations Supervision." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#ecfdf5',
+              100: '#d1fae5',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              900: '#064e3b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px -10px rgba(15, 23, 42, 0.12);
+    }
+    .filter-btn.active {
+      background-color: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.3s ease forwards;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-600 selection:text-white">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-lg bg-slate-900 text-white font-bold text-sm flex items-center justify-center group-hover:bg-emerald-600 transition-colors">
+          RD
+        </span>
+        <div class="leading-tight">
+          <span class="font-bold text-slate-900 block text-sm sm:text-base">Ricky Depa Susanto</span>
+          <span class="text-[11px] text-slate-500 hidden sm:block">B.Sc. Biology &bull; Lab &amp; Operations</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#about" class="hover:text-emerald-600 transition-colors">Profile</a>
+        <a href="#portfolio" class="hover:text-emerald-600 transition-colors">Portfolio &amp; Experience</a>
+        <a href="#publications" class="hover:text-emerald-600 transition-colors">Publications &amp; Certs</a>
+        <a href="#skills" class="hover:text-emerald-600 transition-colors">Skills Matrix</a>
+        <a href="#contact" class="px-4 py-2 rounded-lg bg-slate-900 text-white hover:bg-emerald-600 transition-colors">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#about" class="block py-2 hover:text-emerald-600">Profile</a>
+      <a href="#portfolio" class="block py-2 hover:text-emerald-600">Portfolio &amp; Experience</a>
+      <a href="#publications" class="block py-2 hover:text-emerald-600">Publications &amp; Certs</a>
+      <a href="#skills" class="block py-2 hover:text-emerald-600">Skills Matrix</a>
+      <a href="#contact" class="block py-2 text-emerald-700 font-semibold">Contact &amp; Download CV</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-50 pt-12 pb-16 sm:pt-20 sm:pb-20 border-b border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+            <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            Open to Opportunities &bull; Laboratory R&amp;D/QC &amp; Field Operations
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+            Ricky Depa Susanto
+            <span class="block text-xl sm:text-2xl font-semibold text-emerald-700 mt-2">
+              Biology Graduate &bull; Analytical Laboratory &amp; Field Operations
+            </span>
+          </h1>
+
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Bachelor of Science in Biology from <strong>Universitas Diponegoro</strong> (GPA 3.06/4.00) bridging scientific precision in <strong>laboratory testing, histochemistry, and multivariate data analysis</strong> with proven leadership in <strong>field operations, logistics coordination, and quality compliance</strong>.
+          </p>
+
+          <!-- Dual-Track CV Download & Primary CTA -->
+          <div class="pt-2 flex flex-wrap gap-3">
+            <!-- Replace href with your actual uploaded PDF filenames in GitHub -->
+            <a href="./CV_Lab_RnD_Ricky_Depa_Susanto.pdf" target="_blank" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-emerald-700 transition-colors shadow-sm">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              Download CV (Lab &amp; R&amp;D)
+            </a>
+
+            <a href="./CV_Operations_Ricky_Depa_Susanto.pdf" target="_blank" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white text-slate-800 border border-slate-300 text-sm font-semibold hover:border-slate-900 hover:bg-slate-50 transition-colors shadow-sm">
+              <svg class="w-4 h-4 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              </svg>
+              Download CV (Operations &amp; Generalist)
+            </a>
+
+            <a href="#portfolio" class="inline-flex items-center gap-1.5 px-4 py-3 rounded-xl text-sm font-semibold text-emerald-700 hover:bg-emerald-50 transition-colors">
+              Explore Evidence &rarr;
+            </a>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-500 pt-1">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              Setu, West Java / Jabodetabek (Relocation Ready)
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              Active Driving License (SIM A/C) &amp; Shift-Ready
+            </span>
+          </div>
+        </div>
+
+        <!-- Quick Facts Card -->
+        <div class="lg:col-span-4">
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-5">
+            <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+              <div>
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Education</p>
+                <p class="font-bold text-slate-900 mt-0.5">Universitas Diponegoro</p>
+                <p class="text-xs text-slate-600">B.Sc. in Biology (Graduated 2026)</p>
+              </div>
+              <div class="text-right">
+                <span class="inline-block px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 font-bold text-sm">
+                  GPA 3.06
+                </span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-3.5">
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                <p class="text-2xl font-extrabold text-slate-900">2</p>
+                <p class="text-xs text-slate-600 mt-0.5">Scientific Publications (Sinta 2 &amp; Thesis)</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                <p class="text-2xl font-extrabold text-emerald-700">&gt;50%</p>
+                <p class="text-xs text-slate-600 mt-0.5">Lead-Time Cut in Bio-Fermentation</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                <p class="text-2xl font-extrabold text-slate-900">25+</p>
+                <p class="text-xs text-slate-600 mt-0.5">Species Analyzed via PCA &amp; UPGMA</p>
+              </div>
+              <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                <p class="text-2xl font-extrabold text-slate-900">2+ Yrs</p>
+                <p class="text-xs text-slate-600 mt-0.5">Field Operations &amp; Team Coordination</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dual-Track Value Proposition -->
+  <section id="about" class="py-14 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8">
+      <h2 class="text-2xl font-bold text-slate-900">Two Complementary Strengths</h2>
+      <p class="text-sm text-slate-600 mt-1">Designed for recruiters evaluating either scientific laboratory roles or fast-paced operational supervision.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 card-hover">
+        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold text-slate-900">Track 1: Laboratory Analysis, QC &amp; R&amp;D</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          Experienced in specimen preparation, paraffin embedding, rotary microtome operation, histochemical reagent testing, and multivariate statistical validation (MVSP). Certified in <strong>Pharmaceutical Formulation Development</strong> with strong awareness of GLP, GMP/CPOB, and ISO quality standards.
+        </p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-7 card-hover">
+        <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold text-slate-900">Track 2: Field Operations, Supervision &amp; Data</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          Proven ability to coordinate field crews, manage logistics and inventory (<em>stock opname</em>), oversee venue/area compliance for corporate clients (including <strong>PT Pegadaian</strong>), and build automated spreadsheet tracking systems for high-accuracy operational reporting.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable Portfolio & Experience Section -->
+  <section id="portfolio" class="py-14 bg-white border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Evidence &amp; Track Record</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Projects &amp; Operational Experience</h2>
+          <p class="text-sm text-slate-600 mt-1">Filter by category to inspect relevant scientific research, field supervision, or data systems.</p>
+        </div>
+
+        <!-- Filter Controls -->
+        <div id="filterBar" class="flex flex-wrap gap-2">
+          <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-300 text-slate-700 hover:border-slate-900 transition-colors">
+            All (<span class="count">8</span>)
+          </button>
+          <button type="button" data-filter="lab" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-300 text-slate-700 hover:border-slate-900 transition-colors">
+            Lab &amp; Research (<span class="count">3</span>)
+          </button>
+          <button type="button" data-filter="ops" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-300 text-slate-700 hover:border-slate-900 transition-colors">
+            Field Operations (<span class="count">3</span>)
+          </button>
+          <button type="button" data-filter="digital" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold border border-slate-300 text-slate-700 hover:border-slate-900 transition-colors">
+            Data &amp; Web Tools (<span class="count">2</span>)
+          </button>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="portfolioGrid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1: BRIN Publication -->
+        <article data-category="lab" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold">Lab &amp; Research</span>
+              <span class="text-xs font-medium text-slate-500">Published Aug 2026</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Phenetic &amp; Morphoanatomical Analysis of 25 Asteraceae Species
+            </h3>
+            <p class="text-xs font-semibold text-emerald-700 mt-1">Co-Author &bull; Berita Biologi (BRIN &ndash; Sinta 2)</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Collected and standardized 31 morphological, stomatal, and palynological traits around Mount Ungaran. Executed UPGMA clustering and PCA in MVSP v3.1 to map interspecific similarity (58%&ndash;100%).
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">MVSP 3.1</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">PCA / UPGMA</span>
+            </div>
+            <a href="https://doi.org/10.55981/berita_biologi.2026.12979" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-emerald-700 hover:text-emerald-900 inline-flex items-center gap-1">
+              View DOI &nearr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Undergraduate Thesis -->
+        <article data-category="lab" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold">Lab &amp; Research</span>
+              <span class="text-xs font-medium text-slate-500">2025 &ndash; 2026</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Anatomical Structure &amp; Histochemical Assay of Yellow Dragon Fruit Peel
+            </h3>
+            <p class="text-xs font-semibold text-emerald-700 mt-1">Undergraduate Thesis &bull; UNDIP Repository</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Performed paraffin embedding, rotary microtome sectioning, Safranin&ndash;Fast Green staining, and reagent testing (Dragendorff, 5% NaOH, FeCl&#8323;, Baljet) to localize alkaloids, flavonoids, phenolics, and tannins.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Histochemistry</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Microtome</span>
+            </div>
+            <a href="https://eprints2.undip.ac.id/id/eprint/49006" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-emerald-700 hover:text-emerald-900 inline-flex items-center gap-1">
+              Repository &nearr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Lab Intern & Practicum Assistant -->
+        <article data-category="lab" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-bold">Lab &amp; Research</span>
+              <span class="text-xs font-medium text-slate-500">UNDIP Labs</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Laboratory Analyst Intern &amp; Practicum Assistant
+            </h3>
+            <p class="text-xs font-semibold text-emerald-700 mt-1">Plant Structure, Animal Microtechnique &amp; Basic Biology</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Conducted microscopic stomatal sampling on <em>Cucurbitaceae</em>, prepared animal tissue slides, guided students on standardized laboratory protocols, and maintained equipment readiness &amp; lab safety (K3).
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">GLP &amp; SOP</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Microscopy</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-500">Verified Academic Role</span>
+          </div>
+        </article>
+
+        <!-- Card 4: PT WakeUp EO / Pegadaian -->
+        <article data-category="ops" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-blue-100 text-blue-800 text-[11px] font-bold">Field Operations</span>
+              <span class="text-xs font-medium text-slate-500">Oct &ndash; Nov 2026</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Floor &amp; Ground Crew &mdash; Event Tring by Pegadaian
+            </h3>
+            <p class="text-xs font-semibold text-blue-700 mt-1">PT WakeUp Event Organizer (Client: PT Pegadaian)</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Executed venue layout setup, crowd traffic control, area security compliance, and responsive frontline assistance for corporate clients and visitors during PT Pegadaian's annual flagship event.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Traffic Control</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Client Service</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-500">On-Site Ops</span>
+          </div>
+        </article>
+
+        <!-- Card 5: Aile Decoration -->
+        <article data-category="ops" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-blue-100 text-blue-800 text-[11px] font-bold">Field Operations</span>
+              <span class="text-xs font-medium text-slate-500">2024 &ndash; Present</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Event Operations &amp; Logistics Coordinator
+            </h3>
+            <p class="text-xs font-semibold text-blue-700 mt-1">Aile Decoration (Freelance)</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Supervised field crew assignments, end-to-end equipment logistics, and venue installations against client blueprints under strict deadlines, ensuring service quality and rapid on-site problem resolution.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Team Supervision</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Logistics</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-500">Shift-Ready</span>
+          </div>
+        </article>
+
+        <!-- Card 6: KKN & PKM-K SALVIO -->
+        <article data-category="ops" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-blue-100 text-blue-800 text-[11px] font-bold">Field Operations</span>
+              <span class="text-xs font-medium text-slate-500">2023</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Bio-Fermentation Process Optimization &amp; Venture Logistics
+            </h3>
+            <p class="text-xs font-semibold text-blue-700 mt-1">KKN Sengare &amp; Belmawa PKM-K "SALVIO" Grantee</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Optimized liquid organic fertilizer fermentation using EM-4 bio-activators, cutting production lead time by over 50% (from 1 month to 1&ndash;2 weeks), while managing equipment inventory and order records.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Process Improvement</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Stock Opname</span>
+            </div>
+            <span class="text-xs font-semibold text-emerald-700">&gt;50% Faster</span>
+          </div>
+        </article>
+
+        <!-- Card 7: Jastip-Tracker.id -->
+        <article data-category="digital" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-amber-100 text-amber-800 text-[11px] font-bold">Data &amp; Web Tools</span>
+              <span class="text-xs font-medium text-slate-500">2026</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Jastip-Tracker.id &mdash; Live Order &amp; Margin Tracking System
+            </h3>
+            <p class="text-xs font-semibold text-amber-700 mt-1">GitHub Pages + Google Apps Script + Google Sheets</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Built and deployed an interactive multi-currency order and revenue margin tracker connected directly to Google Sheets via Apps Script, eliminating manual input errors and streamlining daily sales reconciliation.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Apps Script</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Data Automation</span>
+            </div>
+            <a href="https://github.com/ayamcemani10" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-slate-800 hover:text-emerald-700 inline-flex items-center gap-1">
+              GitHub &nearr;
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 8: Data Standardization & Affiliate Analytics -->
+        <article data-category="digital" class="portfolio-card bg-slate-50 rounded-2xl border border-slate-200 p-6 flex flex-col justify-between card-hover">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-amber-100 text-amber-800 text-[11px] font-bold">Data &amp; Web Tools</span>
+              <span class="text-xs font-medium text-slate-500">2023 &ndash; Present</span>
+            </div>
+            <h3 class="text-base font-bold text-slate-900 leading-snug">
+              Structured Spreadsheet Modeling &amp; Digital Sales Analytics
+            </h3>
+            <p class="text-xs font-semibold text-amber-700 mt-1">Microsoft Excel, MVSP &amp; Tokopedia Affiliate</p>
+            <p class="text-sm text-slate-600 mt-3 leading-relaxed">
+              Experienced in designing binary scoring matrices (1/0 encoding), cleaning multi-variable datasets for statistical software, and analyzing conversion metrics to optimize digital marketing performance.
+            </p>
+          </div>
+          <div class="pt-5 mt-5 border-t border-slate-200/80 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Ms. Excel</span>
+              <span class="px-2 py-0.5 bg-white border border-slate-200 rounded text-[11px] text-slate-600">Data Validation</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-500">Analytics</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications & Certifications Verification -->
+  <section id="publications" class="py-14 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-12 gap-8">
+      <!-- Publications -->
+      <div class="lg:col-span-7 space-y-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Verified Academic Output</span>
+          <h2 class="text-2xl font-bold text-slate-900 mt-1">Scientific Publications</h2>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 space-y-5">
+          <div class="border-l-4 border-emerald-600 pl-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 text-[11px] font-bold mb-1.5">
+              Peer-Reviewed Journal &bull; Sinta 2 Accredited (BRIN)
+            </span>
+            <p class="text-sm text-slate-800 leading-relaxed">
+              Olivia, T. B. L., Maharani, F. Z., Saputra, D., Asyura, S. R., <strong>Susanto, R. D.</strong>, Suedy, S. W. A., &amp; Saptiningsih, E. (2026). Penggunaan Karakter Morfoanatomi sebagai Dasar Analisa Kekerabatan pada Famili Asteraceae di Kaki Gunung Ungaran. <em>Berita Biologi</em>, 25(2), 559&ndash;569.
+            </p>
+            <a href="https://doi.org/10.55981/berita_biologi.2026.12979" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-emerald-700 hover:underline mt-2">
+              https://doi.org/10.55981/berita_biologi.2026.12979 &nearr;
+            </a>
+          </div>
+
+          <div class="border-t border-slate-100 pt-5 border-l-4 border-slate-700 pl-4">
+            <span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-[11px] font-bold mb-1.5">
+              Undergraduate Thesis &bull; Universitas Diponegoro
+            </span>
+            <p class="text-sm text-slate-800 leading-relaxed">
+              <strong>Susanto, R. D.</strong> (2026). <em>Struktur Anatomi dan Uji Histokimia Kulit Buah Naga Kuning (Selenicereus megalanthus (Schum. ex Vaupel) Moran)</em>. Fakultas Sains dan Matematika, Universitas Diponegoro.
+            </p>
+            <a href="https://eprints2.undip.ac.id/id/eprint/49006" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-slate-800 hover:text-emerald-700 hover:underline mt-2">
+              https://eprints2.undip.ac.id/id/eprint/49006 &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications & Awards -->
+      <div class="lg:col-span-5 space-y-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700">Credentials</span>
+          <h2 class="text-2xl font-bold text-slate-900 mt-1">Certifications &amp; Grants</h2>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-6 divide-y divide-slate-100">
+          <div class="pb-4">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold text-emerald-700">Industry Certification &bull; 2025</span>
+            </div>
+            <p class="font-bold text-sm text-slate-900 mt-1">Formulation Development in Pharmaceutical Industry</p>
+            <p class="text-xs text-slate-500">Issued by PT Makin Ahli</p>
+          </div>
+
+          <div class="py-4">
+            <span class="text-xs font-bold text-amber-700">National Grant &bull; 2023</span>
+            <p class="font-bold text-sm text-slate-900 mt-1">Belmawa-Funded PKM-K "SALVIO"</p>
+            <p class="text-xs text-slate-500">Program Kreativitas Mahasiswa Kewirausahaan &ndash; UNDIP</p>
+          </div>
+
+          <div class="py-4">
+            <span class="text-xs font-bold text-slate-500">Leadership Training &bull; 2020</span>
+            <p class="font-bold text-sm text-slate-900 mt-1">Basic Student Leadership &amp; Management Training (LKMM-PD)</p>
+            <p class="text-xs text-slate-500">Biology Student Association, Universitas Diponegoro</p>
+          </div>
+
+          <div class="pt-4">
+            <span class="text-xs font-bold text-slate-500">Seminars &bull; 2022</span>
+            <p class="font-bold text-sm text-slate-900 mt-1">G20 Sustainable Development &amp; LinkedIn Career Branding</p>
+            <p class="text-xs text-slate-500">Universitas Diponegoro</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dual-Column Skills Matrix -->
+  <section id="skills" class="py-14 bg-slate-900 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Competency Breakdown</span>
+        <h2 class="text-2xl sm:text-3xl font-bold mt-1">Technical &amp; Operational Skills Matrix</h2>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Laboratory & Scientific -->
+        <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 sm:p-7">
+          <h3 class="text-lg font-bold text-emerald-400 mb-4 flex items-center gap-2">
+            <span>01.</span> Laboratory, Quality &amp; Scientific Analysis
+          </h3>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold">&#10003;</span>
+              <span><strong>Laboratory Techniques:</strong> Sample preparation, paraffin embedding, rotary microtome sectioning, aseptic handling, and microscopic evaluation.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold">&#10003;</span>
+              <span><strong>Chemical &amp; Biological Testing:</strong> Histochemical reagent assays, qualitative/quantitative observation, and pest/environmental biology awareness.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold">&#10003;</span>
+              <span><strong>Quality &amp; Regulatory Standards:</strong> Good Laboratory Practices (GLP), GMP/CPOB &amp; ISO 9001:2015 awareness, CAPA &amp; SOP compliance.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-emerald-400 font-bold">&#10003;</span>
+              <span><strong>Statistical &amp; Scientific Reporting:</strong> Multivariate analysis (MVSP v3.1: PCA &amp; UPGMA), binary matrix standardization, and peer-reviewed manuscript writing.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Field Operations & Digital -->
+        <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 sm:p-7">
+          <h3 class="text-lg font-bold text-sky-400 mb-4 flex items-center gap-2">
+            <span>02.</span> Field Operations, Leadership &amp; Digital Tools
+          </h3>
+          <ul class="space-y-3 text-sm text-slate-200">
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold">&#10003;</span>
+              <span><strong>Field Supervision &amp; Logistics:</strong> Crew task allocation, venue/area quality inspection, crowd traffic control, and on-site troubleshooting.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold">&#10003;</span>
+              <span><strong>Inventory &amp; Administration:</strong> <em>Stock opname</em>, incoming/outgoing goods recording, order reconciliation, and structured operational reporting.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold">&#10003;</span>
+              <span><strong>Productivity &amp; Web Stack:</strong> Microsoft Office (Excel, Word, PowerPoint), Google Workspace, Google Apps Script, and HTML/GitHub Pages deployment.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="text-sky-400 font-bold">&#10003;</span>
+              <span><strong>Mobility &amp; Communication:</strong> Active driving license (SIM A/C), bilingual communication (Indonesian Native, English Professional Working Proficiency).</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-16 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-white rounded-3xl border border-slate-200 p-8 sm:p-10 shadow-sm">
+      <div class="max-w-2xl">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Let's Connect</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Ready to Contribute to Your Team</h2>
+        <p class="text-sm sm:text-base text-slate-600 mt-2">
+          Available for full-time opportunities, shift schedules, and relocation across Jabodetabek, Central Java, or East Java. Feel free to reach out directly via WhatsApp, Email, or LinkedIn.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+        <a href="https://wa.me/6285772457600" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50/40 transition-colors">
+          <p class="text-xs font-semibold text-slate-400">WhatsApp / Phone</p>
+          <p class="text-sm font-bold text-slate-900 mt-1">+62 857-7245-7600</p>
+          <p class="text-xs text-emerald-700 font-semibold mt-2">Chat Now &rarr;</p>
+        </a>
+
+        <div class="p-4 rounded-2xl border border-slate-200 hover:border-slate-400 transition-colors flex flex-col justify-between">
+          <div>
+            <p class="text-xs font-semibold text-slate-400">Email Address</p>
+            <p class="text-sm font-bold text-slate-900 mt-1 break-all">ricky13depa@gmail.com</p>
+          </div>
+          <div class="flex items-center gap-3 mt-2">
+            <a href="mailto:ricky13depa@gmail.com" class="text-xs text-emerald-700 font-semibold hover:underline">Send Email</a>
+            <button id="copyEmailBtn" type="button" class="text-xs text-slate-500 hover:text-slate-900 font-medium underline">Copy</button>
+          </div>
+        </div>
+
+        <a href="https://www.linkedin.com/in/ricky-depa-susanto/" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl border border-slate-200 hover:border-blue-500 hover:bg-blue-50/40 transition-colors">
+          <p class="text-xs font-semibold text-slate-400">LinkedIn Profile</p>
+          <p class="text-sm font-bold text-slate-900 mt-1">Ricky Depa Susanto</p>
+          <p class="text-xs text-blue-700 font-semibold mt-2">Connect &rarr;</p>
+        </a>
+
+        <a href="https://github.com/ayamcemani10" target="_blank" rel="noopener noreferrer" class="p-4 rounded-2xl border border-slate-200 hover:border-slate-900 hover:bg-slate-50 transition-colors">
+          <p class="text-xs font-semibold text-slate-400">GitHub Repositories</p>
+          <p class="text-sm font-bold text-slate-900 mt-1">@ayamcemani10</p>
+          <p class="text-xs text-slate-700 font-semibold mt-2">View Code &rarr;</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 py-8 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4">
+      <p>&copy; <span id="year"></span> Ricky Depa Susanto. Built for GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Filtering & Utility Script -->
+  <script>
+    // Dynamic copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile navigation toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Portfolio category filter
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        const selected = btn.getAttribute('data-filter');
+        portfolioCards.forEach((card) => {
+          const category = card.getAttribute('data-category');
+          if (selected === 'all' || category === selected) {
+            card.classList.remove('hidden');
+            card.classList.remove('animate-fade-in');
+            void card.offsetWidth; // trigger reflow for smooth animation
+            card.classList.add('animate-fade-in');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // One-click email copy
+    const copyEmailBtn = document.getElementById('copyEmailBtn');
+    copyEmailBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('ricky13depa@gmail.com').then(() => {
+        const originalText = copyEmailBtn.textContent;
+        copyEmailBtn.textContent = 'Copied!';
+        copyEmailBtn.classList.add('text-emerald-700', 'font-bold');
+        setTimeout(() => {
+          copyEmailBtn.textContent = originalText;
+          copyEmailBtn.classList.remove('text-emerald-700', 'font-bold');
+        }, 2000);
+      });
+    });
+  </script>
+</body>
+</html>
